@@ -34,13 +34,13 @@ Main.java
 - Performs a parametric sweep using arrays and loops.
 - Validates user inputs.
 
-- Parametric Sweep
+Parametric Sweep
 
 The program evaluates nine displacement values ranging from -0.100 m to 0.100 m.
 
 It displays the corresponding restoring force, elastic potential energy, and oscillation period in a formatted console table.
 
-- Input Validation
+ Input Validation
 
 The program checks for:
 - Negative or zero mass.
@@ -50,10 +50,10 @@ The program checks for:
 - Invalid numbers of springs.
 - Non-finite numerical values.
 
-- AI Assistance Disclosure
+AI Assistance Disclosure
 
 AI assistance was used for the initial code structure, Java syntax, computational method organization, and debugging guidance.
 
 The formulas were checked against standard Hooke's Law and Simple Harmonic Motion equations. Numerical test cases were used to verify the calculations.
 
-The student is responsible for reviewing, testing, and understanding the submitted implementation.
+I am responsible for reviewing, testing, and understanding the submitted implementation.
