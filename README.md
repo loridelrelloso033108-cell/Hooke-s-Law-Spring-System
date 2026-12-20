@@ -52,7 +52,7 @@ The program checks for:
 
 AI Assistance Disclosure
 
-AI assistance was used for the initial code structure, Java syntax, computational method organization, and debugging guidance.
+AI assistance with Chatgpt was used for the initial code structure, Java syntax, computational method organization, and debugging guidance.
 
 The formulas were checked against standard Hooke's Law and Simple Harmonic Motion equations. Numerical test cases were used to verify the calculations.
 
